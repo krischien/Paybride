@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PayBridge</string>
+    <string name="acc_description">Internal automation service to execute approved payment flows.</string>
+</resources>

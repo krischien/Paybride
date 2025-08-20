@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="8dp">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_device_hub"
+            android:tint="@color/purple_primary"
+            android:layout_marginEnd="12dp"
+            tools:ignore="UseAppTint" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agent Controller"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple_primary"
+            android:fontFamily="@font/roboto_medium" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="@font/roboto_regular"
+        android:gravity="center_horizontal"
+        android:text="Configure and manage your monitoring agent"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+
+<!--    <EditText-->
+<!--        android:id="@+id/inputServer"-->
+<!--        android:hint="Server URL (e.g. http://10.0.2.2:300"-->
+<!--        android:inputType="textUri"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"/>-->
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:boxBackgroundMode="filled"
+        app:boxBackgroundColor="@color/input_background"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxStrokeWidth="0dp"
+        android:hint="Server URL (e.g. http://10.0.2.2:300"
+        app:boxStrokeWidthFocused="2dp"
+        app:boxStrokeColor="@color/purple_primary"
+        app:hintTextColor="@color/text_hint"
+        app:startIconDrawable="@drawable/ic_computer"
+        app:startIconTint="@color/text_hint">
+
+    <com.google.android.material.textfield.TextInputEditText
+        android:id="@+id/inputServer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Server URL"
+        android:inputType="textUri"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:fontFamily="@font/roboto_regular" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+<!--    <EditText-->
+<!--        android:id="@+id/inputDeviceID"-->
+<!--        android:hint="Device ID (e.g., device-01)"-->
+<!--        android:inputType="textUri"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"/>-->
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        app:boxBackgroundMode="filled"
+        app:boxBackgroundColor="@color/input_background"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:boxStrokeWidth="0dp"
+        app:boxStrokeWidthFocused="2dp"
+        app:boxStrokeColor="@color/purple_primary"
+        app:hintTextColor="@color/text_hint"
+        app:startIconDrawable="@drawable/ic_smartphone"
+        app:startIconTint="@color/text_hint"
+        app:endIconMode="clear_text"
+        app:endIconTint="@color/text_hint">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputDeviceID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Device ID"
+            android:inputType="text"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:fontFamily="@font/roboto_regular" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+<!--    <Button-->
+<!--        android:id="@+id/btnSave"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginTop="30dp"-->
+<!--        android:text="Save and Start Agent" />-->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Save and Start Agent"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/roboto_medium"
+        app:backgroundTint="@color/purple_primary"
+        app:cornerRadius="16dp"
+        app:icon="@drawable/ic_play_arrow"
+        app:iconGravity="textStart"
+        app:iconTint="@color/white"
+        app:iconSize="20dp"
+        android:layout_marginBottom="24dp"
+        android:elevation="4dp"
+        app:elevation="4dp" />
+
+<!--    <Button-->
+<!--        android:id="@+id/btnOpenAccess"-->
+<!--        android:text="Open Accessibility Settings"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"/>-->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnOpenAccess"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Open Accessibility Settings"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:fontFamily="@font/roboto_regular"
+        app:strokeColor="@color/stroke_color"
+        app:strokeWidth="1dp"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/ic_settings"
+        app:iconGravity="textStart"
+        app:iconTint="@color/text_primary"
+        app:iconSize="18dp"
+        android:layout_marginBottom="12dp"
+        android:background="@color/button_background" />
+
+
+<!--    <Button-->
+<!--        android:id="@+id/btnOpennotif"-->
+<!--        android:text="Open Notification Access"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"/>-->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnOpennotif"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Open Notification Access"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:fontFamily="@font/roboto_regular"
+        app:strokeColor="@color/stroke_color"
+        app:strokeWidth="1dp"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/ic_notifications"
+        app:iconGravity="textStart"
+        app:iconTint="@color/text_primary"
+        app:iconSize="18dp"
+        android:layout_marginBottom="24dp"
+        android:background="@color/button_background" />
+
+<!--    <TextView-->
+<!--        android:id="@+id/statustext"-->
+<!--        android:text="Status:idle"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:paddingTop="16dp"/>-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/status_background"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:src="@drawable/ic_circle"
+            android:layout_marginEnd="12dp"
+            app:tint="@color/status_ready" />
+
+        <TextView
+            android:id="@+id/statustext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ready to connect to monitoring server"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:fontFamily="@font/roboto_regular" />
+
+    </LinearLayout>
+
+</LinearLayout>
+</ScrollView>
+
